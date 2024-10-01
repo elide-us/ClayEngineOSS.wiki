@@ -1,15 +1,8 @@
-### Minerals for Extraction of Simplified Elements
+## Minerals
 
 For each mineral, we provide its composition, the element that can be extracted from it, and its uses in the game.
 
-### 1. **Water (H₂O)**
-
-- **Composition:** Hydrogen and Oxygen.
-- **Extracted Element:** **Hydrogen (H)**
-- **Uses:**
-  - Essential for life, agriculture, and various crafting recipes.
-  - Can be electrolyzed to extract hydrogen for energy production or alchemy.
-  - Vital for erosion processes and environmental interactions.
+---
 
 ### 2. **Halite (NaCl)**
 
@@ -20,6 +13,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Essential for crafting items like glass and for tanning hides.
   - Source of chlorine for crafting disinfectants and bleaching agents (though chlorine is not assigned a unique mineral here).
 
+---
+
 ### 3. **Sylvite (KCl)**
 
 - **Composition:** Potassium Chloride.
@@ -27,6 +22,8 @@ For each mineral, we provide its composition, the element that can be extracted 
 - **Uses:**
   - Key ingredient in fertilizers to enhance plant growth.
   - Used in crafting certain chemical compounds and alchemical recipes.
+
+---
 
 ### 4. **Calcite (CaCO₃)**
 
@@ -37,6 +34,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Used in agriculture to adjust soil pH and improve fertility.
   - Found in limestone and marble, useful for building and crafting.
 
+---
+
 ### 5. **Ilmenite (FeTiO₃)**
 
 - **Composition:** Iron Titanium Oxide.
@@ -45,6 +44,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Source of titanium for crafting advanced tools and armor.
   - Important for creating high-strength alloys.
   - Used in specialized equipment and machinery.
+
+---
 
 ### 6. **Chromite (FeCr₂O₄)**
 
@@ -55,6 +56,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Enhances durability of tools and weapons.
   - Important for metal plating and finishes.
 
+---
+
 ### 7. **Hematite (Fe₂O₃)**
 
 - **Composition:** Iron(III) Oxide.
@@ -63,6 +66,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Fundamental for crafting tools, weapons, and building materials.
   - Abundant and essential for early-game progression.
   - Used in creating steel when combined with carbon.
+
+---
 
 ### 8. **Linnaeite (Co₃S₄)**
 
@@ -73,6 +78,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Important for high-tech equipment and weaponry.
   - Adds strength and durability to metal products.
 
+---
+
 ### 9. **Millerite (NiS)**
 
 - **Composition:** Nickel Sulfide.
@@ -81,6 +88,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Essential for crafting stainless steel and advanced metal components.
   - Used in coinage and specialty alloys.
   - Enhances corrosion resistance in metal items.
+
+---
 
 ### 10. **Chalcopyrite (CuFeS₂)**
 
@@ -91,6 +100,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Fundamental for creating bronze when alloyed with tin.
   - Important for wiring and conductive materials.
 
+---
+
 ### 11. **Sphalerite (ZnS)**
 
 - **Composition:** Zinc Sulfide.
@@ -99,6 +110,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Used in galvanization to prevent rusting of iron and steel.
   - Essential for crafting brass when combined with copper.
   - Important in creating alloys and metal treatments.
+
+---
 
 ### 12. **Argentite (Ag₂S)**
 
@@ -109,6 +122,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Used in decorative items and ceremonial objects.
   - Essential for electrical components due to high conductivity.
 
+---
+
 ### 13. **Native Platinum (Pt)**
 
 - **Composition:** Pure Platinum.
@@ -117,6 +132,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Used in advanced technology and high-end crafting.
   - Extremely rare and valuable.
   - Integral in catalytic processes and specialized equipment.
+
+---
 
 ### 14. **Native Gold (Au)**
 
@@ -127,6 +144,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Sought after for trade and wealth accumulation.
   - Utilized in high-end electronic components.
 
+---
+
 ### 15. **Uraninite (UO₂)**
 
 - **Composition:** Uranium Dioxide.
@@ -135,6 +154,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Rare element used for advanced technology or as an energy source.
   - Could be part of high-level quests or powerful artifacts.
   - Potential for crafting unique items with special properties.
+
+---
 
 ### 16. **Bauxite (Al(OH)₃)**
 
@@ -145,6 +166,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Used in making utensils, building materials, and certain alloys.
   - Important for transportation devices and structures.
 
+---
+
 ### 17. **Coal (C)**
 
 - **Composition:** Primarily Carbon.
@@ -153,6 +176,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Used as a fuel source for smelting and heating.
   - Can be processed into graphite for specialized crafting.
   - Essential in steel production when combined with iron.
+
+---
 
 ### 18. **Quartz (SiO₂)**
 
@@ -163,6 +188,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Abundant in sand and rock formations.
   - Used in creating molds and high-temperature materials.
 
+---
+
 ### 19. **Cassiterite (SnO₂)**
 
 - **Composition:** Tin Dioxide.
@@ -171,6 +198,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Used in crafting bronze when alloyed with copper.
   - Important for making pewter and soldering materials.
   - Utilized in coating and plating processes.
+
+---
 
 ### 20. **Galena (PbS)**
 
@@ -181,6 +210,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Can be employed in creating weights and ammunition.
   - Important for protective equipment and infrastructure.
 
+---
+
 ### 21. **Saltpeter (KNO₃)**
 
 - **Composition:** Potassium Nitrate.
@@ -190,6 +221,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Key ingredient in crafting gunpowder for explosives.
   - Used in food preservation techniques.
 
+---
+
 ### 22. **Apatite (Ca₅(PO₄)₃(F,Cl,OH))**
 
 - **Composition:** Calcium Phosphate.
@@ -198,6 +231,8 @@ For each mineral, we provide its composition, the element that can be extracted 
   - Vital for crafting fertilizers to improve soil fertility.
   - Used in creating certain alloys and chemical compounds.
   - Important for agricultural development.
+
+---
 
 ### 23. **Native Sulfur (S₈)**
 
@@ -214,6 +249,8 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 These minerals were widely known and utilized, serving as fundamental resources for various applications in crafting, building, and technology.
 
+---
+
 ### 1. **Flint (SiO₂)**
 
 - **Composition:** Microcrystalline Quartz.
@@ -221,6 +258,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Used to make sharp tools and weapons.
   - Essential for creating sparks in fire-starting kits.
   - Important for survival and hunting equipment.
+
+---
 
 ### 2. **Gypsum (CaSO₄·2H₂O)**
 
@@ -230,6 +269,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Employed in soil conditioning for agriculture.
   - Utilized in crafting molds and casts.
 
+---
+
 ### 3. **Slate**
 
 - **Composition:** Fine-grained Metamorphic Rock.
@@ -237,6 +278,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Used as a building material for roofing and flooring.
   - Employed in writing tablets and blackboards.
   - Important for construction and educational tools.
+
+---
 
 ### 4. **Limestone (CaCO₃)**
 
@@ -246,6 +289,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Essential for producing lime for mortar and cement.
   - Utilized in sculpting and decorative architecture.
 
+---
+
 ### 5. **Sandstone**
 
 - **Composition:** Composed mainly of Sand-sized Mineral Particles.
@@ -253,6 +298,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Used in construction for buildings and paving.
   - Can be carved into statues and architectural details.
   - Important for structural and aesthetic purposes.
+
+---
 
 ### 6. **Obsidian**
 
@@ -262,6 +309,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Valued for its aesthetic appeal in decorative items.
   - Integral in crafting high-quality cutting tools.
 
+---
+
 ### 7. **Granite**
 
 - **Composition:** Coarse-grained Igneous Rock.
@@ -269,6 +318,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Used extensively in construction, monuments, and sculptures.
   - Known for its durability and strength.
   - Important for large-scale building projects.
+
+---
 
 ### 8. **Clay (Al₂Si₂O₅(OH)₄)**
 
@@ -278,6 +329,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Used in crafting containers, tiles, and art pieces.
   - Fundamental for early settlement development.
 
+---
+
 ### 9. **Charcoal (C)**
 
 - **Composition:** Carbon-rich Material.
@@ -285,6 +338,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Used as a fuel and in smelting metals.
   - Employed in blacksmithing and gunpowder production.
   - Important for metallurgical processes.
+
+---
 
 ### 10. **Saltpeter (KNO₃)**
 
@@ -300,6 +355,8 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 Gemstones add value and variety to the game, providing opportunities for trade, crafting, and quests. Below are some common gemstones available within the Simplified Elemental System.
 
+---
+
 ### 1. **Diamond (C)**
 
 - **Composition:** Crystalline form of Carbon.
@@ -307,6 +364,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Used in crafting high-durability tools and weapons.
   - Valued for jewelry and high-end trade items.
   - Rare and highly sought after, encouraging deep mining.
+
+---
 
 ### 2. **Emerald (Simplified as Green Beryl)**
 
@@ -316,6 +375,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Can be part of quests or magical artifacts.
   - Valued for its vibrant green color.
 
+---
+
 ### 3. **Ruby (Simplified as Red Corundum)**
 
 - **Composition:** Aluminum Oxide (Al₂O₃) colored by impurities.
@@ -323,6 +384,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Valued for its deep red color in jewelry.
   - Used in crafting decorative items and ceremonial objects.
   - Could be associated with magical properties.
+
+---
 
 ### 4. **Sapphire (Al₂O₃)**
 
@@ -332,6 +395,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Available in various colors depending on impurities.
   - May be linked to quests or special abilities.
 
+---
+
 ### 5. **Amethyst (SiO₂)**
 
 - **Composition:** Purple Variety of Quartz.
@@ -339,6 +404,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Used in crafting decorative items and jewelry.
   - Can be found in geodes or special rock formations.
   - Valued for its aesthetic appeal.
+
+---
 
 ### 6. **Topaz (Simplified as Colored Quartz)**
 
@@ -348,6 +415,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Valued for its range of colors and clarity.
   - Enhances the variety of gemstones available.
 
+---
+
 ### 7. **Opal (SiO₂·nH₂O)**
 
 - **Composition:** Hydrated Silicon Dioxide.
@@ -355,6 +424,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Known for its iridescent play-of-color.
   - Used in crafting unique jewelry pieces.
   - May be associated with luck or special in-game effects.
+
+---
 
 ### 8. **Garnet (Simplified as Silicate Mineral)**
 
@@ -364,6 +435,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Valued for its deep red color in jewelry.
   - Adds diversity to gemstone options.
 
+---
+
 ### 9. **Pearl (CaCO₃)**
 
 - **Composition:** Calcium Carbonate layers produced by mollusks.
@@ -371,6 +444,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
   - Used in crafting jewelry and decorative items.
   - Can be harvested from oysters or found in treasure chests.
   - Symbolizes wealth and rarity.
+
+---
 
 ### 10. **Turquoise (Simplified as Copper Mineral)**
 
