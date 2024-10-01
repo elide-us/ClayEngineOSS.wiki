@@ -2,7 +2,7 @@
 
 Elements combine within voxels to form compounds that represent different materials with unique properties and uses. These compounds are essential for various gameplay mechanics, including crafting, building, and environmental interactions.
 
-### Key Compounds
+# Compounds
 
 ## **1. Water (H₂O)**
    - **Formation:** Composed of hydrogen and oxygen.
