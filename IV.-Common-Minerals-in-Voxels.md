@@ -18,7 +18,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 ## 2. **Sylvite (KCl)**
 
 - **Composition:** Potassium Chloride.
-- **Extracted Element:** **Potassium (K)**
+- **Extracted Element:** [**Potassium (K)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
 - **Uses:**
   - Key ingredient in fertilizers to enhance plant growth.
   - Used in crafting certain chemical compounds and alchemical recipes.
