@@ -482,3 +482,8 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 - **Economy Development:** Rare minerals and gemstones can become valuable commodities, promoting trade and economic growth within the game
 - **Environmental Interaction:** Minerals influence terrain features, such as mountain ranges rich in ores or deserts abundant in quartz sand.
 - **Educational Aspect:** Players learn about historical uses of minerals and gemstones, enriching their gaming experience.
+
+## Notes on Mineral Availability
+
+- **Exotic Elements:** While some minerals in reality contain elements not present in the Simplified Elemental System, the selected minerals are derived using only the included elements.
+- **Substitutions and Simplifications:** For gameplay purposes, certain minerals may be simplified or adjusted to fit within the elemental constraints while maintaining their essential characteristics.
