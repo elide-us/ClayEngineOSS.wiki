@@ -6,6 +6,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ## **1. Water (H₂O)**
    - **Formation:** Composed of hydrogen and oxygen.
+   - **Extracted Element:** [**Hydrogen (H)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
    - **Uses:**
      - Essential for plant growth and biological functions.
      - Plays a critical role in erosion processes and sediment transport.
