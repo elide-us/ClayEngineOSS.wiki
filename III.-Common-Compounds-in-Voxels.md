@@ -376,7 +376,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-### **Integration into Gameplay**
+## **Integration into Gameplay**
 
 - **Expanded Crafting Options:**
   - Players can experiment with different alloys to create items with specific properties, such as increased durability, corrosion resistance, or aesthetic appeal.
