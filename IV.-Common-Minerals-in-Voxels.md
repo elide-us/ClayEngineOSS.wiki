@@ -1,10 +1,10 @@
-## Minerals for Extraction
+# Minerals for Extraction
 
 For each mineral, we provide its composition, the element that can be extracted from it, and its uses in the game.
 
 ---
 
-# 1. **Halite (NaCl)**
+1. **Halite (NaCl)**
 
 - **Composition:** Sodium Chloride (common salt).
 - **Extracted Element:** [**Sodium (Na)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
@@ -15,7 +15,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 2. **Sylvite (KCl)**
+2. **Sylvite (KCl)**
 
 - **Composition:** Potassium Chloride.
 - **Extracted Element:** [**Potassium (K)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
@@ -25,7 +25,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 3. **Calcite (CaCO₃)**
+3. **Calcite (CaCO₃)**
 
 - **Composition:** Calcium Carbonate.
 - **Extracted Element:** [**Calcium (Ca)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-2-alkaline-earth-metals-2-valence-electrons)
@@ -36,7 +36,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 4. **Ilmenite (FeTiO₃)**
+4. **Ilmenite (FeTiO₃)**
 
 - **Composition:** Iron Titanium Oxide.
 - **Extracted Element:** **Titanium (Ti)**
@@ -47,7 +47,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 5. **Chromite (FeCr₂O₄)**
+5. **Chromite (FeCr₂O₄)**
 
 - **Composition:** Iron Chromium Oxide.
 - **Extracted Element:** **Chromium (Cr)**
@@ -58,7 +58,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 6. **Hematite (Fe₂O₃)**
+6. **Hematite (Fe₂O₃)**
 
 - **Composition:** Iron(III) Oxide.
 - **Extracted Element:** **Iron (Fe)**
@@ -69,7 +69,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 7. **Linnaeite (Co₃S₄)**
+7. **Linnaeite (Co₃S₄)**
 
 - **Composition:** Cobalt Sulfide.
 - **Extracted Element:** **Cobalt (Co)**
@@ -80,7 +80,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 8. **Millerite (NiS)**
+8. **Millerite (NiS)**
 
 - **Composition:** Nickel Sulfide.
 - **Extracted Element:** **Nickel (Ni)**
@@ -91,7 +91,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 9. **Chalcopyrite (CuFeS₂)**
+9. **Chalcopyrite (CuFeS₂)**
 
 - **Composition:** Copper Iron Sulfide.
 - **Extracted Element:** **Copper (Cu)**
@@ -102,7 +102,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 10. **Sphalerite (ZnS)**
+10. **Sphalerite (ZnS)**
 
 - **Composition:** Zinc Sulfide.
 - **Extracted Element:** **Zinc (Zn)**
@@ -113,7 +113,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 11. **Argentite (Ag₂S)**
+11. **Argentite (Ag₂S)**
 
 - **Composition:** Silver Sulfide.
 - **Extracted Element:** **Silver (Ag)**
@@ -124,7 +124,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 12. **Native Platinum (Pt)**
+12. **Native Platinum (Pt)**
 
 - **Composition:** Pure Platinum.
 - **Extracted Element:** **Platinum (Pt)**
@@ -135,7 +135,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 13. **Native Gold (Au)**
+13. **Native Gold (Au)**
 
 - **Composition:** Pure Gold.
 - **Extracted Element:** **Gold (Au)**
@@ -146,7 +146,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 14. **Uraninite (UO₂)**
+14. **Uraninite (UO₂)**
 
 - **Composition:** Uranium Dioxide.
 - **Extracted Element:** **Uranium (U)**
@@ -157,7 +157,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 15. **Bauxite (Al(OH)₃)**
+15. **Bauxite (Al(OH)₃)**
 
 - **Composition:** Hydrated Aluminum Oxide.
 - **Extracted Element:** **Aluminum (Al)**
@@ -168,7 +168,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 16. **Coal (C)**
+16. **Coal (C)**
 
 - **Composition:** Primarily Carbon.
 - **Extracted Element:** **Carbon (C)**
@@ -179,7 +179,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 17. **Quartz (SiO₂)**
+17. **Quartz (SiO₂)**
 
 - **Composition:** Silicon Dioxide.
 - **Extracted Element:** **Silicon (Si)**
@@ -190,7 +190,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 18. **Cassiterite (SnO₂)**
+18. **Cassiterite (SnO₂)**
 
 - **Composition:** Tin Dioxide.
 - **Extracted Element:** **Tin (Sn)**
@@ -201,7 +201,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 19. **Galena (PbS)**
+19. **Galena (PbS)**
 
 - **Composition:** Lead Sulfide.
 - **Extracted Element:** **Lead (Pb)**
@@ -212,7 +212,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 20. **Saltpeter (KNO₃)**
+20. **Saltpeter (KNO₃)**
 
 - **Composition:** Potassium Nitrate.
 - **Extracted Element:** **Nitrogen (N)**
@@ -223,7 +223,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 21. **Apatite (Ca₅(PO₄)₃(F,Cl,OH))**
+21. **Apatite (Ca₅(PO₄)₃(F,Cl,OH))**
 
 - **Composition:** Calcium Phosphate.
 - **Extracted Element:** **Phosphorus (P)**
@@ -234,7 +234,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 22. **Native Sulfur (S₈)**
+22. **Native Sulfur (S₈)**
 
 - **Composition:** Elemental Sulfur.
 - **Extracted Element:** **Sulfur (S)**
@@ -245,13 +245,13 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## Further Common Minerals
+# Further Common Minerals
 
 These minerals were widely known and utilized, serving as fundamental resources for various applications in crafting, building, and technology.
 
 ---
 
-## 1. **Flint (SiO₂)**
+1. **Flint (SiO₂)**
 
 - **Composition:** Microcrystalline Quartz.
 - **Uses:**
@@ -261,7 +261,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 2. **Gypsum (CaSO₄·2H₂O)**
+2. **Gypsum (CaSO₄·2H₂O)**
 
 - **Composition:** Calcium Sulfate Dihydrate.
 - **Uses:**
@@ -271,7 +271,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 3. **Slate**
+3. **Slate**
 
 - **Composition:** Fine-grained Metamorphic Rock.
 - **Uses:**
@@ -281,7 +281,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 4. **Limestone (CaCO₃)**
+4. **Limestone (CaCO₃)**
 
 - **Composition:** Calcium Carbonate.
 - **Uses:**
@@ -291,7 +291,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 5. **Sandstone**
+5. **Sandstone**
 
 - **Composition:** Composed mainly of Sand-sized Mineral Particles.
 - **Uses:**
@@ -301,7 +301,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 6. **Obsidian**
+6. **Obsidian**
 
 - **Composition:** Volcanic Glass rich in Silica.
 - **Uses:**
@@ -311,7 +311,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 7. **Granite**
+7. **Granite**
 
 - **Composition:** Coarse-grained Igneous Rock.
 - **Uses:**
@@ -321,7 +321,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 8. **Clay (Al₂Si₂O₅(OH)₄)**
+8. **Clay (Al₂Si₂O₅(OH)₄)**
 
 - **Composition:** Hydrated Aluminum Silicate.
 - **Uses:**
@@ -331,7 +331,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 9. **Charcoal (C)**
+9. **Charcoal (C)**
 
 - **Composition:** Carbon-rich Material.
 - **Uses:**
@@ -341,7 +341,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 10. **Saltpeter (KNO₃)**
+10. **Saltpeter (KNO₃)**
 
 - **Composition:** Potassium Nitrate.
 - **Uses:**
@@ -351,7 +351,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 11. **Graphite (C)**
+11. **Graphite (C)**
 
 - **Composition:** Pure carbon.
 - **Uses:**
@@ -361,7 +361,7 @@ These minerals were widely known and utilized, serving as fundamental resources 
 
 ---
 
-## 12. **Feldspar (KAlSi₃O₈, NaAlSi₃O₈)**
+12. **Feldspar (KAlSi₃O₈, NaAlSi₃O₈)**
 
 - **Composition:** Potassium or sodium aluminum silicate.
 - **Uses:**
@@ -369,13 +369,13 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Used in crafting glass, ceramics, and glazes.
   - Essential for making pottery and decorative items.
 
-## Common Gemstones
+# Common Gemstones
 
 Gemstones add value and variety to the game, providing opportunities for trade, crafting, and quests. Below are some common gemstones available within the Simplified Elemental System.
 
 ---
 
-## 1. **Diamond (C)**
+1. **Diamond (C)**
 
 - **Composition:** Crystalline form of Carbon.
 - **Uses:**
@@ -385,7 +385,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 2. **Emerald (Simplified as Green Beryl)**
+2. **Emerald (Simplified as Green Beryl)**
 
 - **Composition:** For gameplay purposes, can be considered a variety of Quartz (SiO₂) colored by trace elements.
 - **Uses:**
@@ -395,7 +395,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 3. **Ruby (Simplified as Red Corundum)**
+3. **Ruby (Simplified as Red Corundum)**
 
 - **Composition:** Aluminum Oxide (Al₂O₃) colored by impurities.
 - **Uses:**
@@ -405,7 +405,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 4. **Sapphire (Al₂O₃)**
+4. **Sapphire (Al₂O₃)**
 
 - **Composition:** Aluminum Oxide.
 - **Uses:**
@@ -415,7 +415,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 5. **Amethyst (SiO₂)**
+5. **Amethyst (SiO₂)**
 
 - **Composition:** Purple Variety of Quartz.
 - **Uses:**
@@ -425,7 +425,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 6. **Topaz (Simplified as Colored Quartz)**
+6. **Topaz (Simplified as Colored Quartz)**
 
 - **Composition:** For gameplay, can be considered a colored form of Quartz.
 - **Uses:**
@@ -435,7 +435,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 7. **Opal (SiO₂·nH₂O)**
+7. **Opal (SiO₂·nH₂O)**
 
 - **Composition:** Hydrated Silicon Dioxide.
 - **Uses:**
@@ -445,7 +445,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 8. **Garnet (Simplified as Silicate Mineral)**
+8. **Garnet (Simplified as Silicate Mineral)**
 
 - **Composition:** Silicate Minerals with various elements.
 - **Uses:**
@@ -455,7 +455,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 9. **Pearl (CaCO₃)**
+9. **Pearl (CaCO₃)**
 
 - **Composition:** Calcium Carbonate layers produced by mollusks.
 - **Uses:**
@@ -465,7 +465,7 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 ---
 
-## 10. **Turquoise (Simplified as Copper Mineral)**
+10. **Turquoise (Simplified as Copper Mineral)**
 
 - **Composition:** For gameplay, can be considered a copper-based mineral.
 - **Uses:**
