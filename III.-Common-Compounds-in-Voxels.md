@@ -5,81 +5,81 @@ Elements combine within voxels to form compounds that represent different materi
 ---
 
 ## **1. Water (H₂O)**
-   - **Formation:** Composed of hydrogen and oxygen.
-   - **Extracted Element:** [**Hydrogen (H)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
-   - **Uses:**
-     - Essential for plant growth and biological functions.
-     - Plays a critical role in erosion processes and sediment transport.
-     - Used in crafting recipes and alchemical processes.
+- **Formation:** Composed of hydrogen and oxygen.
+- **Extracted Element:** [**Hydrogen (H)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
+- **Uses:**
+  - Essential for plant growth and biological functions.
+  - Plays a critical role in erosion processes and sediment transport.
+  - Used in crafting recipes and alchemical processes.
 
 ---
 
 ## **2. Carbon Dioxide (CO₂)**
-   - **Formation:** Composed of carbon and oxygen.
-   - **Uses:**
-     - Vital for plant photosynthesis.
-     - Influences environmental processes and atmospheric dynamics.
-     - Can be involved in crafting and chemical reactions.
+- **Formation:** Composed of carbon and oxygen.
+- **Uses:**
+  - Vital for plant photosynthesis.
+  - Influences environmental processes and atmospheric dynamics.
+  - Can be involved in crafting and chemical reactions.
 
 ---
 
 ## **3. Silicon Dioxide (SiO₂)**
-   - **Occurrence:** Found in quartz, sand, and glass.
-   - **Uses:**
-     - Fundamental material for crafting glass and ceramics.
-     - Used in building structures and as a raw material for advanced items.
-     - Integral in creating molds and casting components.
+- **Occurrence:** Found in quartz, sand, and glass.
+- **Uses:**
+  - Fundamental material for crafting glass and ceramics.
+  - Used in building structures and as a raw material for advanced items.
+  - Integral in creating molds and casting components.
 
 ---
 
 ## **4. Calcium Carbonate (CaCO₃)**
-   - **Occurrence:** Found in limestone, marble, and chalk.
-   - **Uses:**
-     - Essential for construction materials like cement and mortar.
-     - Used in crafting decorative items and sculptures.
-     - Influences soil pH and can affect plant growth.
+- **Occurrence:** Found in limestone, marble, and chalk.
+- **Uses:**
+  - Essential for construction materials like cement and mortar.
+  - Used in crafting decorative items and sculptures.
+  - Influences soil pH and can affect plant growth.
 
 ---
 
 ## **5. Iron Oxide (Fe₂O₃)**
-   - **Occurrence:** Found in rust and iron ores.
-   - **Uses:**
-     - Used for coloring materials and crafting pigments.
-     - Important in crafting tools, weapons, and building materials.
-     - Can indicate the presence of iron deposits for mining.
+- **Occurrence:** Found in rust and iron ores.
+- **Uses:**
+  - Used for coloring materials and crafting pigments.
+  - Important in crafting tools, weapons, and building materials.
+  - Can indicate the presence of iron deposits for mining.
 
 ---
 
 ## **6. Sodium Chloride (NaCl)**
-   - **Common Name:** Salt.
-   - **Uses:**
-     - Used in food preservation and seasoning.
-     - Essential in various chemical processes and crafting recipes.
-     - Can be employed in curing hides and preserving materials.
+- **Common Name:** Salt.
+- **Uses:**
+  - Used in food preservation and seasoning.
+  - Essential in various chemical processes and crafting recipes.
+  - Can be employed in curing hides and preserving materials.
 
 ---
 
 ## **7. Potassium Nitrate (KNO₃)**
-   - **Uses:**
-     - Key ingredient in fertilizers to enhance plant growth.
-     - Used in crafting recipes like gunpowder for explosives.
-     - Can be involved in food preservation techniques.
+- **Uses:**
+  - Key ingredient in fertilizers to enhance plant growth.
+  - Used in crafting recipes like gunpowder for explosives.
+  - Can be involved in food preservation techniques.
 
 ---
 
 ## **8. Copper Sulfate (CuSO₄)**
-   - **Uses:**
-     - Employed in crafting fungicides and pesticides.
-     - Used in chemical processes and as a mordant in dyeing.
+- **Uses:**
+  - Employed in crafting fungicides and pesticides.
+  - Used in chemical processes and as a mordant in dyeing.
      - Can be part of advanced crafting and alchemy recipes.
 
 ---
 
 ## **9. Phosphoric Acid (H₃PO₄)**
-   - **Uses:**
-     - Essential in producing fertilizers.
-     - Used in various industrial and crafting processes.
-     - Can be involved in rust removal and metal treatment.
+- **Uses:**
+  - Essential in producing fertilizers.
+  - Used in various industrial and crafting processes.
+  - Can be involved in rust removal and metal treatment.
 
 ---
 
