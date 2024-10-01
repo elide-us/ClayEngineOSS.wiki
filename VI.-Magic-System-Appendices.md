@@ -80,7 +80,7 @@ All spells fall within one of the following domains:
 
 ### Specialty Domains
 
-Within each school, there are two primary sub-domains:
+Additionally, spells may be listed as one of these specializations, and each specialization is associated with at least two schools that are particularly adept in that specialization.
 
 - **Thaumaturgy** – Divine magic associated with healing and protection (White/Green).
 - **Astromancy** – Scrying and celestial magic involving stars and planets (White/Yellow).
