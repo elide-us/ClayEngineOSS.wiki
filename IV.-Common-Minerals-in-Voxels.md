@@ -359,6 +359,16 @@ These minerals were widely known and utilized, serving as fundamental resources 
   - Essential for creating electrodes and battery components.
   - Can be processed into diamonds under high-pressure conditions.
 
+---
+
+## 12. **Feldspar (KAlSi₃O₈, NaAlSi₃O₈)**
+
+- **Composition:** Potassium or sodium aluminum silicate.
+- **Uses:**
+  - Common rock-forming mineral.
+  - Used in crafting glass, ceramics, and glazes.
+  - Essential for making pottery and decorative items.
+
 ## Common Gemstones
 
 Gemstones add value and variety to the game, providing opportunities for trade, crafting, and quests. Below are some common gemstones available within the Simplified Elemental System.
