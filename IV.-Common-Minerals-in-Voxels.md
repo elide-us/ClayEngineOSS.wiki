@@ -7,7 +7,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 ## 1. **Halite (NaCl)**
 
 - **Composition:** Sodium Chloride (common salt).
-- **Extracted Element:** **Sodium (Na)**
+- **Extracted Element:** [**Sodium (Na)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
 - **Uses:**
   - Used in food preservation, seasoning, and chemical processes.
   - Essential for crafting items like glass and for tanning hides.
