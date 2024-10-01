@@ -1,6 +1,6 @@
-### Purpose and Design
+## Purpose and Design
 
-The [[Simplified Elemental System]] serves as the foundational mechanism for simulating material properties, crafting resources, and driving environmental interactions within the voxel-based world of our MMORPG. This system is meticulously designed to enhance realism and player engagement by:
+The **Simplified Elemental System** serves as the foundational mechanism for simulating material properties, crafting resources, and driving environmental interactions within the voxel-based world of our MMORPG. This system is meticulously designed to enhance realism and player engagement by:
 
 1. **Providing a Foundation for Material Properties, Crafting, and Environmental Interactions:**
    - Establishing a core framework that simulates the physical and chemical properties of materials.
