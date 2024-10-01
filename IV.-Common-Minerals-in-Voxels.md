@@ -479,6 +479,6 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 
 - **Resource Exploration:** Players are encouraged to explore various biomes and geological formations to find these minerals and gemstones.
 - **Crafting and Trade:** Minerals and gemstones enhance crafting possibilities, allowing for the creation of unique items, weapons, and armor.
-- **Economy Development:** Rare minerals and gemstones can become valuable commodities, promoting trade and economic growth within the game.
-- **Quests and Lore:** Incorporating these materials into quests adds depth to the storyline and provides players with meaningful objectives.
+- **Economy Development:** Rare minerals and gemstones can become valuable commodities, promoting trade and economic growth within the game
+- **Environmental Interaction:** Minerals influence terrain features, such as mountain ranges rich in ores or deserts abundant in quartz sand.
 - **Educational Aspect:** Players learn about historical uses of minerals and gemstones, enriching their gaming experience.
