@@ -210,9 +210,9 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## Common Minerals up to the Colonial Era
+### Further Common Minerals
 
-These minerals were widely known and utilized up to the colonial days, serving as fundamental resources for various applications in crafting, building, and technology.
+These minerals were widely known and utilized, serving as fundamental resources for various applications in crafting, building, and technology.
 
 ### 1. **Flint (SiO₂)**
 
