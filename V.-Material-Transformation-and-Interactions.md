@@ -219,6 +219,6 @@ The procedural plant system simulates realistic plant growth, reproduction, and 
 
 ---
 
-# F. Conclusion
+## F. Conclusion
 
 Material transformation and interactions enrich the game world by introducing realistic and dynamic processes. The integration of the **Simplified Elemental System** ensures consistency and depth across various gameplay mechanics, from crafting and environmental simulation to biological systems. By understanding and engaging with these processes, players can influence the world around them, leading to a more immersive and interactive experience.
