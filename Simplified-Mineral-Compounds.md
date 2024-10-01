@@ -389,7 +389,3 @@ Gemstones add value and variety to the game, providing opportunities for trade, 
 - **Economy Development:** Rare minerals and gemstones can become valuable commodities, promoting trade and economic growth within the game.
 - **Quests and Lore:** Incorporating these materials into quests adds depth to the storyline and provides players with meaningful objectives.
 - **Educational Aspect:** Players learn about historical uses of minerals and gemstones, enriching their gaming experience.
-
----
-
-By reorganizing the minerals with the mineral name first and the extracted element below, we've aligned the structure with your request. Each mineral is uniquely associated with one of the Simplified Elements, ensuring clarity and focus within your game's elemental system. This organization enhances the gameplay experience by providing players with a straightforward understanding of resource extraction and utilization.
