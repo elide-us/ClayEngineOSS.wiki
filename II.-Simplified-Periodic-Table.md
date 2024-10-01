@@ -1,4 +1,4 @@
-## Elements
+# Elements
 
 
 
@@ -165,7 +165,7 @@
 
 ---
 
-## **Notes on Valence Electrons and Gameplay Mechanics:**
+### **Notes on Valence Electrons and Gameplay Mechanics:**
 
 - **Transition Metals:** Transition metals have variable valence electrons due to their d-orbitals. For gameplay purposes, assigning them common valence counts aids in crafting recipes and understanding elemental interactions.
 
@@ -175,7 +175,7 @@
 
 ---
 
-**Gameplay Benefits:**
+### **Gameplay Benefits:**
 
 - **Intuitive Crafting:** Players can use the atomic number and valence electron information to anticipate crafting outcomes, making the system more engaging.
 
