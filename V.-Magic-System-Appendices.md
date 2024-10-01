@@ -278,7 +278,3 @@ Cantrips are simple spells that can be cast by anyone with sufficient intelligen
 ### Learning and Practice
 
 Cantrips are often the first spells learned by aspiring mages and serve as a gateway to more advanced magic. Regular practice helps the caster improve control and efficiency, laying the groundwork for mastering higher-level spells. Despite their simplicity, cantrips can be creatively applied in various situations, showcasing the versatility of magic.
-
----
-
-By completing and expanding the Psionics and Cantrips sections, we have provided a comprehensive overview suitable for inclusion as a top-level wiki page, Section VI.
