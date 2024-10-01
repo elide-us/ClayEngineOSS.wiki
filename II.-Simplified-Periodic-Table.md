@@ -30,7 +30,7 @@
 
 ---
 
-## **Transition Metals (Group 3-12) (Variable Valence Electrons)**
+## **Group 3-12: Transition Metals (Variable Valence Electrons)**
 
 1. **Titanium (Ti)**
    - **Atomic Number:** 22
