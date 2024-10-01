@@ -4,7 +4,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 
 ---
 
-## 1. **Halite (NaCl)**
+### 1. **Halite (NaCl)**
 
 - **Composition:** Sodium Chloride (common salt).
 - **Extracted Element:** [**Sodium (Na)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
