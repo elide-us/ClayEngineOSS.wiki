@@ -1,8 +1,8 @@
-## Overview
+## Compounds
 
 Elements combine within voxels to form compounds that represent different materials with unique properties and uses. These compounds are essential for various gameplay mechanics, including crafting, building, and environmental interactions.
 
-# Compounds
+---
 
 ## **1. Water (H₂O)**
    - **Formation:** Composed of hydrogen and oxygen.
@@ -11,12 +11,16 @@ Elements combine within voxels to form compounds that represent different materi
      - Plays a critical role in erosion processes and sediment transport.
      - Used in crafting recipes and alchemical processes.
 
+---
+
 ## **2. Carbon Dioxide (CO₂)**
    - **Formation:** Composed of carbon and oxygen.
    - **Uses:**
      - Vital for plant photosynthesis.
      - Influences environmental processes and atmospheric dynamics.
      - Can be involved in crafting and chemical reactions.
+
+---
 
 ## **3. Silicon Dioxide (SiO₂)**
    - **Occurrence:** Found in quartz, sand, and glass.
@@ -25,12 +29,16 @@ Elements combine within voxels to form compounds that represent different materi
      - Used in building structures and as a raw material for advanced items.
      - Integral in creating molds and casting components.
 
+---
+
 ## **4. Calcium Carbonate (CaCO₃)**
    - **Occurrence:** Found in limestone, marble, and chalk.
    - **Uses:**
      - Essential for construction materials like cement and mortar.
      - Used in crafting decorative items and sculptures.
      - Influences soil pH and can affect plant growth.
+
+---
 
 ## **5. Iron Oxide (Fe₂O₃)**
    - **Occurrence:** Found in rust and iron ores.
@@ -39,6 +47,8 @@ Elements combine within voxels to form compounds that represent different materi
      - Important in crafting tools, weapons, and building materials.
      - Can indicate the presence of iron deposits for mining.
 
+---
+
 ## **6. Sodium Chloride (NaCl)**
    - **Common Name:** Salt.
    - **Uses:**
@@ -46,11 +56,15 @@ Elements combine within voxels to form compounds that represent different materi
      - Essential in various chemical processes and crafting recipes.
      - Can be employed in curing hides and preserving materials.
 
+---
+
 ## **7. Potassium Nitrate (KNO₃)**
    - **Uses:**
      - Key ingredient in fertilizers to enhance plant growth.
      - Used in crafting recipes like gunpowder for explosives.
      - Can be involved in food preservation techniques.
+
+---
 
 ## **8. Copper Sulfate (CuSO₄)**
    - **Uses:**
@@ -58,13 +72,17 @@ Elements combine within voxels to form compounds that represent different materi
      - Used in chemical processes and as a mordant in dyeing.
      - Can be part of advanced crafting and alchemy recipes.
 
+---
+
 ## **9. Phosphoric Acid (H₃PO₄)**
    - **Uses:**
      - Essential in producing fertilizers.
      - Used in various industrial and crafting processes.
      - Can be involved in rust removal and metal treatment.
 
-### Alloys
+---
+
+## Alloys
 
 Alloys are combinations of metals that result in materials with enhanced properties, crucial for advanced crafting and construction. Expanding the selection of alloys in your game enriches the crafting system and provides players with more options for creating specialized tools, weapons, and items. Below are additional common alloys that can be integrated into your game, all derived from the **Simplified Elemental System**.
 
@@ -239,19 +257,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **13. Babbitt Metal (SnPbCuSb)**
-
-- **Composition:** Alloy of tin (Sn), lead (Pb), copper (Cu), and antimony (Sb).
-  - Note: Antimony (Sb) is not in the Simplified Elemental System but could be represented for gameplay purposes.
-- **Uses:**
-  - **Bearing material for machinery.**
-    - Provides low friction and good conformability.
-  - **Engine components.**
-    - Used in parts requiring smooth motion and reduced wear.
-
----
-
-## **14. Bell Metal (CuSn)**
+## **13. Bell Metal (CuSn)**
 
 - **Composition:** Alloy of copper (Cu) and tin (Sn) with a higher tin content than bronze.
 - **Uses:**
@@ -264,27 +270,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **15. Lead-Tin Alloys**
-
-- **Terne (PbSn)**
-  - **Composition:** Lead (Pb) and tin (Sn), with lead being the major component.
-  - **Uses:**
-    - **Coating for steel sheets.**
-      - Provides corrosion resistance for roofing and cladding.
-    - **Fuel tanks and containers.**
-      - Used where protection from the elements is necessary.
-- **Type Metal (PbSnSb)**
-  - **Composition:** Lead (Pb), tin (Sn), and antimony (Sb).
-    - Again, antimony (Sb) could be included for gameplay purposes.
-  - **Uses:**
-    - **Casting movable type for printing presses.**
-      - Essential for producing books and documents.
-    - **Durable and wear-resistant components.**
-      - Maintains sharp details over multiple uses.
-
----
-
-## **16. Coinage Alloys**
+## **14. Coinage Alloys**
 
 - **Billon (AgCu)**
   - **Composition:** Silver (Ag) and copper (Cu) with a higher proportion of copper.
