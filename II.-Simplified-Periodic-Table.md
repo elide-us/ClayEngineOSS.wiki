@@ -1,4 +1,8 @@
-### **Group 1: Alkali Metals (1 Valence Electron)**
+## Elements
+
+
+
+## **Group 1: Alkali Metals (1 Valence Electron)**
 
 1. **Hydrogen (H)**
    - **Atomic Number:** 1
@@ -17,7 +21,7 @@
 
 ---
 
-### **Group 2: Alkaline Earth Metals (2 Valence Electrons)**
+## **Group 2: Alkaline Earth Metals (2 Valence Electrons)**
 
 1. **Calcium (Ca)**
    - **Atomic Number:** 20
@@ -26,7 +30,7 @@
 
 ---
 
-### **Transition Metals (Variable Valence Electrons)**
+## **Transition Metals (Group 3-12) (Variable Valence Electrons)**
 
 1. **Titanium (Ti)**
    - **Atomic Number:** 22
@@ -85,7 +89,7 @@
 
 ---
 
-### **Group 13: Boron Group (3 Valence Electrons)**
+## **Group 13: Boron Group (3 Valence Electrons)**
 
 1. **Aluminum (Al)**
    - **Atomic Number:** 13
@@ -94,7 +98,7 @@
 
 ---
 
-### **Group 14: Carbon Group (4 Valence Electrons)**
+## **Group 14: Carbon Group (4 Valence Electrons)**
 
 1. **Carbon (C)**
    - **Atomic Number:** 6
@@ -118,7 +122,7 @@
 
 ---
 
-### **Group 15: Pnictogens (5 Valence Electrons)**
+## **Group 15: Pnictogens (5 Valence Electrons)**
 
 1. **Nitrogen (N)**
    - **Atomic Number:** 7
@@ -132,7 +136,7 @@
 
 ---
 
-### **Group 16: Chalcogens (6 Valence Electrons)**
+## **Group 16: Chalcogens (6 Valence Electrons)**
 
 1. **Oxygen (O)**
    - **Atomic Number:** 8
@@ -146,7 +150,7 @@
 
 ---
 
-### **Group 17: Halogens (7 Valence Electrons)**
+## **Group 17: Halogens (7 Valence Electrons)**
 
 1. **Chlorine (Cl)**
    - **Atomic Number:** 17
@@ -155,13 +159,13 @@
 
 ---
 
-### **Group 18: Noble Gases (8 Valence Electrons)**
+## **Group 18: Noble Gases (8 Valence Electrons)**
 
 - **No elements in this group**
 
 ---
 
-**Notes on Valence Electrons and Gameplay Mechanics:**
+## **Notes on Valence Electrons and Gameplay Mechanics:**
 
 - **Transition Metals:** Transition metals have variable valence electrons due to their d-orbitals. For gameplay purposes, assigning them common valence counts aids in crafting recipes and understanding elemental interactions.
 
