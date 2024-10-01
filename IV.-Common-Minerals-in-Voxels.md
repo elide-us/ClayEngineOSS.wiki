@@ -28,7 +28,7 @@ For each mineral, we provide its composition, the element that can be extracted 
 ## 3. **Calcite (CaCO₃)**
 
 - **Composition:** Calcium Carbonate.
-- **Extracted Element:** **Calcium (Ca)**
+- **Extracted Element:** [**Calcium (Ca)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-2-alkaline-earth-metals-2-valence-electrons)
 - **Uses:**
   - Primary material for construction (cement, mortar, concrete).
   - Used in agriculture to adjust soil pH and improve fertility.
