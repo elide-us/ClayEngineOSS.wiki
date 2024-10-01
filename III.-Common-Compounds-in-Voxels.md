@@ -1,10 +1,10 @@
-## Compounds
+# Compounds
 
 Elements combine within voxels to form compounds that represent different materials with unique properties and uses. These compounds are essential for various gameplay mechanics, including crafting, building, and environmental interactions.
 
 ---
 
-## **1. Water (H₂O)**
+**1. Water (H₂O)**
 - **Formation:** Composed of hydrogen and oxygen.
 - **Extracted Element:** [**Hydrogen (H)**](https://github.com/elide-us/ClayEngineOSS/wiki/II.-Simplified-Periodic-Table#group-1-alkali-metals-1-valence-electron)
 - **Uses:**
@@ -14,7 +14,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **2. Carbon Dioxide (CO₂)**
+**2. Carbon Dioxide (CO₂)**
 - **Formation:** Composed of carbon and oxygen.
 - **Uses:**
   - Vital for plant photosynthesis.
@@ -23,7 +23,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **3. Silicon Dioxide (SiO₂)**
+**3. Silicon Dioxide (SiO₂)**
 - **Occurrence:** Found in quartz, sand, and glass.
 - **Uses:**
   - Fundamental material for crafting glass and ceramics.
@@ -32,7 +32,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **4. Calcium Carbonate (CaCO₃)**
+**4. Calcium Carbonate (CaCO₃)**
 - **Occurrence:** Found in limestone, marble, and chalk.
 - **Uses:**
   - Essential for construction materials like cement and mortar.
@@ -41,7 +41,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **5. Iron Oxide (Fe₂O₃)**
+**5. Iron Oxide (Fe₂O₃)**
 - **Occurrence:** Found in rust and iron ores.
 - **Uses:**
   - Used for coloring materials and crafting pigments.
@@ -50,7 +50,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **6. Sodium Chloride (NaCl)**
+**6. Sodium Chloride (NaCl)**
 - **Common Name:** Salt.
 - **Uses:**
   - Used in food preservation and seasoning.
@@ -59,7 +59,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **7. Potassium Nitrate (KNO₃)**
+**7. Potassium Nitrate (KNO₃)**
 - **Uses:**
   - Key ingredient in fertilizers to enhance plant growth.
   - Used in crafting recipes like gunpowder for explosives.
@@ -67,7 +67,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **8. Copper Sulfate (CuSO₄)**
+**8. Copper Sulfate (CuSO₄)**
 - **Uses:**
   - Employed in crafting fungicides and pesticides.
   - Used in chemical processes and as a mordant in dyeing.
@@ -75,7 +75,7 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## **9. Phosphoric Acid (H₃PO₄)**
+**9. Phosphoric Acid (H₃PO₄)**
 - **Uses:**
   - Essential in producing fertilizers.
   - Used in various industrial and crafting processes.
@@ -83,13 +83,13 @@ Elements combine within voxels to form compounds that represent different materi
 
 ---
 
-## Alloys
+# Alloys
 
 Alloys are combinations of metals that result in materials with enhanced properties, crucial for advanced crafting and construction. Expanding the selection of alloys in your game enriches the crafting system and provides players with more options for creating specialized tools, weapons, and items. Below are additional common alloys that can be integrated into your game, all derived from the **Simplified Elemental System**.
 
 ---
 
-## **1. Brass (CuZn)**
+**1. Brass (CuZn)**
 
 - **Composition:** Alloy of copper (Cu) and zinc (Zn).
 - **Uses:**
@@ -103,7 +103,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **2. Pewter (SnPb)**
+**2. Pewter (SnPb)**
 
 - **Composition:** Alloy of tin (Sn) and lead (Pb).
 - **Uses:**
@@ -116,7 +116,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **3. Cast Iron (FeC)**
+**3. Cast Iron (FeC)**
 
 - **Composition:** Alloy of iron (Fe) with a higher carbon content (2-4%) than steel.
 - **Uses:**
@@ -129,7 +129,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **4. Solder (SnPb)**
+**4. Solder (SnPb)**
 
 - **Composition:** Alloy of tin (Sn) and lead (Pb) in varying proportions.
 - **Uses:**
@@ -142,7 +142,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **5. Sterling Silver (AgCu)**
+**5. Sterling Silver (AgCu)**
 
 - **Composition:** Alloy of silver (Ag) (92.5%) and copper (Cu) (7.5%).
 - **Uses:**
@@ -155,7 +155,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **6. Electrum (AuAg)**
+**6. Electrum (AuAg)**
 
 - **Composition:** Natural alloy of gold (Au) and silver (Ag).
 - **Uses:**
@@ -168,7 +168,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **7. Gunmetal (CuSnZn)**
+**7. Gunmetal (CuSnZn)**
 
 - **Composition:** Alloy of copper (Cu), tin (Sn), and zinc (Zn).
 - **Uses:**
@@ -181,7 +181,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **8. Nickel Silver (CuNiZn)**
+**8. Nickel Silver (CuNiZn)**
 
 - **Composition:** Alloy of copper (Cu), nickel (Ni), and zinc (Zn).
 - **Uses:**
@@ -194,7 +194,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **9. Wrought Iron (Fe with Slag Inclusions)**
+**9. Wrought Iron (Fe with Slag Inclusions)**
 
 - **Composition:** Iron (Fe) with very low carbon content and fibrous slag inclusions.
 - **Uses:**
@@ -207,7 +207,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **10. White Gold (AuNi)**
+**10. White Gold (AuNi)**
 
 - **Composition:** Alloy of gold (Au) and nickel (Ni), sometimes with palladium.
 - **Uses:**
@@ -220,7 +220,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **11. Bronze Variations**
+**11. Bronze Variations**
 
 - **Phosphor Bronze (CuSnP)**
   - **Composition:** Copper (Cu), tin (Sn), and phosphorus (P).
@@ -239,7 +239,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **12. Steel Variations**
+**12. Steel Variations**
 
 - **Carbon Steel (FeC)**
   - **Composition:** Iron (Fe) with varying carbon (C) content.
@@ -258,7 +258,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **13. Bell Metal (CuSn)**
+**13. Bell Metal (CuSn)**
 
 - **Composition:** Alloy of copper (Cu) and tin (Sn) with a higher tin content than bronze.
 - **Uses:**
@@ -271,7 +271,7 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## **14. Coinage Alloys**
+**14. Coinage Alloys**
 
 - **Billon (AgCu)**
   - **Composition:** Silver (Ag) and copper (Cu) with a higher proportion of copper.
@@ -290,13 +290,13 @@ Alloys are combinations of metals that result in materials with enhanced propert
 
 ---
 
-## Biological Chemicals
+# Biological Chemicals
 
 In addition to inorganic compounds, voxels can contain biological chemicals crucial for plant growth, decay processes, and ecosystem dynamics. These organic compounds play significant roles in the game's environmental simulation and resource management.
 
 ---
 
-## **1. Lignin**
+**1. Lignin**
    - **Occurrence:** Found in wood.
    - **Uses:**
      - Provides rigidity and resistance to decay in plants.
@@ -305,7 +305,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **2. Cellulose**
+**2. Cellulose**
    - **Occurrence:** Found in plant cell walls.
    - **Uses:**
      - Provides structural support to plants.
@@ -314,7 +314,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **3. Chlorophyll**
+**3. Chlorophyll**
    - **Occurrence:** Green pigment in plants.
    - **Uses:**
      - Essential for photosynthesis.
@@ -323,7 +323,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **4. Resin**
+**4. Resin**
    - **Occurrence:** Produced by plants, especially conifers.
    - **Uses:**
      - Used in crafting adhesives, varnishes, and sealants.
@@ -332,7 +332,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **5. Nectar**
+**5. Nectar**
    - **Occurrence:** Produced by flowers.
    - **Uses:**
      - Attracts pollinators, influencing plant reproduction.
@@ -341,7 +341,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **6. Pollen**
+**6. Pollen**
    - **Occurrence:** Produced by plants for reproduction.
    - **Uses:**
      - Can affect allergies in characters, adding gameplay dynamics.
@@ -350,7 +350,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **7. Humus**
+**7. Humus**
    - **Occurrence:** Organic component of soil.
    - **Uses:**
      - Enhances soil fertility, crucial for agriculture.
@@ -359,7 +359,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **8. Wax**
+**8. Wax**
    - **Occurrence:** Produced by plants and insects (e.g., bees).
    - **Uses:**
      - Used in crafting candles, polishes, and waterproofing materials.
@@ -368,7 +368,7 @@ In addition to inorganic compounds, voxels can contain biological chemicals cruc
 
 ---
 
-## **9. Oils**
+**9. Oils**
    - **Occurrence:** Found in seeds and fruits.
    - **Uses:**
      - Used in cooking, crafting, and as fuel for lamps.
