@@ -234,25 +234,23 @@ In the full synergy cycle—**White -> Yellow -> Red -> Orange -> Black -> Blue 
 
 ---
 
-#### **Shape and School Assignments**:
-
 - **Orbis** – Circle - The Shape of White  
-  A perfect circular shape, often used in spells related to balance, protection, or completeness.
+  A perfect circular shape, typical to area effect spells.
 
 - **Serratus** – Sawtooth Wave - The Shape of Yellow  
-  A zigzag pattern resembling a lightning bolt, representing chaotic or rapid energy movements.
+  A zigzag pattern resembling a lightning bolt.
 
 - **Rectus** – Straight Line - The Shape of Red  
-  A direct and forceful line, often used in spells focused on power or precision.
+  A direct and forceful line, often used in spells focused on precision.
 
 - **Chevronis** – Chevron - The Shape of Orange  
-  An angled shape, symbolizing sharp, abrupt changes or chaotic motion.
+  An angled shape, resembling a sharp, piercing wave, or cone.
 
 - **Lunaris** – Crescent - The Shape of Black  
-  A curved, crescent-like shape, often associated with cycles, protection, or death.
+  A curved, crescent-like shape, often associated with shields and shadows.
 
 - **Undula** – Sine Wave - The Shape of Blue  
-  A flowing, wave-like shape representing fluidity and smooth transitions.
+  A flowing, wave-like shape..
 
 - **Spiralis** – Spiral - The Shape of Green  
-  A continuous, coiling shape, representing growth, regeneration, or looping cycles.
+  A continuous, coiling shape.
