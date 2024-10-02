@@ -54,7 +54,7 @@ Nouns define the objects, elements, and forces that the magic system can interac
 - **Mentis** – Mind  
   Represents thought, intellect, and psychic forces. Mentis is used in spells that influence mental clarity, control, or confusion.
 
-#### Additional Common Object Nouns:
+#### Additional Common Objects
 - **Gladius** – Sword  
   A blade or sharp-edged weapon. Represents martial strength or cutting power.
 
