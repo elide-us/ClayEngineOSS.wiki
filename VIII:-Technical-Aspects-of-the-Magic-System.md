@@ -30,15 +30,6 @@ Each spell follows an order of operations:
 
 This system ensures consistent processing and limitless possibilities, while requiring players to research and validate spells for balance.
 
-### **Integration into the MMO World**
-
-The procedural spell system is integral to our hybrid MMO, enhancing both player experience and Dungeon Master capabilities.
-
-**Dungeon Master Customization:**
-
-- Dungeon Masters craft unique encounters by applying procedural animations and effects to create engaging boss monsters.
-- This system allows for challenging and unpredictable scenarios, enhancing immersion.
-
 ### **The Constructor Kit Philosophy**
 
 Embracing a **constructor kit** approach, we empower players and Dungeon Masters to shape almost every aspect of the game world:
@@ -48,5 +39,3 @@ Embracing a **constructor kit** approach, we empower players and Dungeon Masters
 - **Environmental Interaction:** Players influence how NPCs and objects engage with the environment, leading to dynamic gameplay.
 
 By fully embracing procedural generation, we offer endless possibilities for creativity and experimentation, allowing players to shape their ever-evolving world.
-
----
