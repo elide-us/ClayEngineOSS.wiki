@@ -326,7 +326,7 @@ In the full synergy cycle—**White -> Yellow -> Red -> Orange -> Black -> Blue 
 23. **Heavenly and Infernal Hierarchies** – *Aetheron*  
     Refers to seraphim, cherubim, and other celestial beings in heavenly hierarchies.
 
-24. **Mythological Birds** – *Pyrravus*  
+- **Pyrravus** - Mythological Birds 
     Represents creatures like phoenixes, thunderbirds, and other mythological avian creatures.
 
 - **Insectilis** - Insectoid and Arachnid Creatures  
