@@ -22,12 +22,6 @@ This allows players to solve problems in ways that align with their magical affi
 
 ### **Interaction with the World**
 
-Objects and entities react to spells based on their magical names:
-
-- **Healing:** Casting **"Vas Vita"** (*Greater Life*) significantly heals a target, as **"Vita"** (Life) interacts with their health. This would have the opposite effect on undead, damaging them.
-- **Light and Shadow:** Using **"Umbra"** (Shadow) on a light source extinguishes it, while **"Lux"** (Light) can illuminate dark areas.
-- **Elemental Effects:** Casting **"Aqua"** (Water) on fire douses it; using **"Ignis"** (Heat) on water might produce steam.
-
 Each spell follows an order of operations:
 
 1. **Core Effect:** Determined by nouns and verbs.
@@ -44,11 +38,6 @@ The procedural spell system is integral to our hybrid MMO, enhancing both player
 
 - Dungeon Masters craft unique encounters by applying procedural animations and effects to create engaging boss monsters.
 - This system allows for challenging and unpredictable scenarios, enhancing immersion.
-
-**Procedural Generation Beyond Spells:**
-
-- The game world—including weapons, armor, and environments—is procedurally generated.
-- This enables complex systems like procedural creatures and animations, deepening game variability.
 
 ### **The Constructor Kit Philosophy**
 
