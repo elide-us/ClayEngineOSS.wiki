@@ -257,241 +257,88 @@ In the full synergy cycle—**White -> Yellow -> Red -> Orange -> Black -> Blue 
 
 ### **Creatures**
 
+1. **Undead Beings** – *Mortivus*  
+   Represents creatures like vampires, zombies, and liches.
+
+2. **Lycanthropes and Shapeshifters** – *Mutarex*  
+   Refers to werewolves, selkies, and other transformative beings.
+
+3. **Spirits and Ghosts** – *Umbraxis*  
+   Covers spirits such as wraiths, banshees, and other ghostly entities.
+
+4. **Eldritch Abominations** – *Tenebryth*  
+   Represents unspeakable horrors from beyond, like Great Old Ones and Shoggoths.
+
+5. **Demons and Infernal Beings** – *Inferaxis*  
+   Refers to demons, devils, ifrits, and other infernal creatures.
+
+6. **Elemental Entities** – *Elementor*  
+   Represents elemental beings like fire elementals, sylphs, and undines.
+
+7. **Fae and Fairy Folk** – *Faerilis*  
+   Refers to faeries, leprechauns, spriggans, and other fae creatures.
+
+8. **Divine and Semi-Divine Beings** – *Divinor*  
+   Encompasses gods, demigods, and other divine entities.
+
+9. **Mythical Beasts and Monsters** – *Bestyros*  
+   Refers to creatures like dragons, griffins, and manticores.
+
+10. **Hybrid Creatures** – *Chimerus*  
+    Represents centaurs, minotaurs, and other mixed-beast creatures.
+
+11. **Constructs and Animated Beings** – *Automivus*  
+    Refers to golems, animated statues, and other artificial beings.
+
+12. **Giants and Titans** – *Titanox*  
+    Covers giants, titans, and other colossal entities.
+
+13. **Sea and Water Creatures** – *Aquorim*  
+    Represents krakens, merfolk, and sea serpents.
+
+14. **Celestial and Cosmic Beings** – *Astralyth*  
+    Refers to star beasts, cosmic dragons, and celestial entities.
+
+15. **Shadow and Darkness Entities** – *Noctilaris*  
+    Represents creatures that embody darkness and shadow, like shades and shadow beasts.
+
+16. **Magical Animals and Beasts** – *Mystivora*  
+    Refers to magical creatures like unicorns, phoenixes, and hippogriffs.
+
+17. **Tricksters and Illusionists** – *Illusorix*  
+    Represents beings skilled in illusion and trickery, like kitsune and Pookas.
+
+18. **Underground and Earth Dwellers** – *Terradun*  
+    Refers to creatures like dwarves, kobolds, and gnomes.
+
+19. **Cursed and Enchanted Beings** – *Maleforix*  
+    Represents cursed creatures like liches, witches, and enchanted knights.
+
+20. **Desert and Middle-Eastern Creatures** – *Aridusol*  
+    Covers desert-dwelling creatures like sphinxes, lamassu, and rocs.
+
+21. **Forest and Nature Spirits** – *Sylvaris*  
+    Refers to dryads, ents, and other nature-related beings.
+
+22. **Beings of Fate and Time** – *Tempivor*  
+    Represents creatures associated with time and fate, like the Moirai and Norns.
+
+23. **Heavenly and Infernal Hierarchies** – *Aetheron*  
+    Refers to seraphim, cherubim, and other celestial beings in heavenly hierarchies.
+
+24. **Mythological Birds** – *Pyrravus*  
+    Represents creatures like phoenixes, thunderbirds, and other mythological avian creatures.
+
+- **Insectilis** - Insectoid and Arachnid Creatures  
+  Refers to giant spiders, scarab beetles, and other insect-like entities.
+
 - **Animalia** – Animal  
   Represents general animals and beasts found in nature.
 
 - **Reptilia** – Reptile  
   Denotes reptiles such as snakes, lizards, and other cold-blooded creatures.
 
-- **Insecta** – Insect  
-  Refers to insects and arthropods, from the smallest ants to giant spiders.
-
-- **Mortuus** – Undead  
-  Signifies beings that have been reanimated after death, encompassing all undead creatures.
-
-- **Golem** – Golem  
-  Represents constructs made from materials like clay, stone, or metal, animated through magic.
-
-- **Draco** – Dragon  
-  Denotes dragons, majestic and powerful creatures known for their wisdom and might.
-
-- **Acephalus** – Headless  
-  Represents headless beings, often undead or cursed creatures lacking a head.
-
-- **Elvus** – Elf  
-  Signifies elves, graceful beings with a deep connection to nature and magic.
-
-- **Dvergr** – Dwarf  
-  Represents dwarves, stout and skilled craftsmen known for their mining and forging abilities.
-
-- **Orcus** – Orc  
-  Denotes orcs, strong and fierce humanoid warriors.
-
-- **Goblinus** – Goblin  
-  Represents goblins, small, cunning creatures often involved in trickery or mischief.
-
-- **Trollus** – Troll  
-  Denotes trolls, large and powerful creatures, sometimes with regenerative abilities.
-
-- **Gigantus** – Giant  
-  Represents giants, enormous beings known for their incredible strength.
-
-- **Faerie** – Fairy  
-  Denotes fairies, small magical beings with wings, associated with enchantments and nature.
-
-- **Pixius** – Pixie  
-  Represents pixies, tiny, playful creatures known for their mischief and magic.
-
-- **Nympha** – Nymph  
-  Denotes nymphs, spirits of nature tied to specific natural features like rivers or trees.
-
-- **Dryadus** – Dryad  
-  Represents dryads, tree spirits that embody the essence of the forest.
-
-- **Sirena** – Mermaid  
-  Denotes mermaids, beings with the upper body of a human and the tail of a fish, dwelling in the sea.
-
-- **Centaurus** – Centaur  
-  Represents centaurs, creatures with the upper body of a human and the lower body of a horse.
-
-- **Minotaurus** – Minotaur  
-  Denotes minotaurs, beings with the body of a human and the head of a bull.
-
-- **Unicornis** – Unicorn  
-  Represents unicorns, mythical horses with a single, spiraled horn.
-
-- **Pegasus** – Pegasus  
-  Denotes winged horses capable of flight.
-
-- **Griffinus** – Griffin  
-  Represents griffins, creatures with the body of a lion and the head and wings of an eagle.
-
-- **Phoenix** – Phoenix  
-  Denotes the immortal firebird that is reborn from its own ashes.
-
-- **Harpyia** – Harpy  
-  Represents harpies, winged creatures with the body of a bird and the face of a woman.
-
-- **Hydra** – Hydra  
-  Denotes multi-headed serpentine monsters, often possessing regenerative abilities.
-
-- **Chimera** – Chimera  
-  Represents creatures composed of parts from various animals, typically lion, goat, and serpent.
-
-- **Cyclops** – Cyclops  
-  Denotes one-eyed giants known for their brute strength.
-
-- **Sphinx** – Sphinx  
-  Represents creatures with the body of a lion and the head of a human, often guarding secrets.
-
-- **Lycan** – Werewolf  
-  Denotes werewolves, humans capable of transforming into wolf-like creatures.
-
-- **Vampyrus** – Vampire  
-  Represents vampires, undead beings that feed on the life essence of the living, usually blood.
-
-- **Zombus** – Zombie  
-  Denotes zombies, reanimated corpses devoid of will, driven by basic instincts.
-
-- **Skeletus** – Skeleton  
-  Represents animated skeletal remains, often serving as soldiers in undead armies.
-
-- **Phantasma** – Ghost  
-  Denotes ghosts, spirits of the deceased lingering in the mortal realm.
-
-- **Umbra** – Wraith  
-  Represents wraiths, shadowy and insubstantial undead beings filled with malice.
-
-- **Lich** – Lich  
-  Denotes powerful undead sorcerers who have achieved immortality through dark magic.
-
-- **Ghulus** – Ghoul  
-  Represents ghouls, undead creatures that feast on the flesh of the dead.
-
-- **Spectrus** – Specter  
-  Denotes spectral apparitions, often haunting specific locations or objects.
-
-- **Banshee** – Banshee  
-  Represents spirits whose wails foretell death, often seen as omens.
-
-- **Shade** – Umbrus  
-  Denotes shades, shadows or remnants of souls that have not fully passed on.
-
-- **Elementalis** – Elemental  
-  Represents beings composed of elemental forces like fire, water, air, or earth.
-
-- **Djinn** – Djinn  
-  Denotes genies, powerful spirits from Middle Eastern lore capable of granting wishes.
-
-- **Salamandra** – Salamander  
-  Represents elemental fire creatures, often associated with flames and heat.
-
-- **Kraken** – Kraken  
-  Denotes colossal sea monsters, often resembling giant squids or octopuses.
-
-- **Ogrus** – Ogre  
-  Represents ogres, large and brutish humanoids known for their voracious appetites.
-
-- **Koboldus** – Kobold  
-  Denotes small, subterranean creatures, often mischievous and fond of mining.
-
-- **Impus** – Imp  
-  Represents small demons or spirits known for causing minor troubles.
-
-- **Daemon** – Demon  
-  Denotes malevolent beings from the nether realms, embodying evil and chaos.
-
-- **Angelus** – Angel  
-  Represents celestial beings of light, often messengers or warriors of higher powers.
-
-- **Basiliscus** – Basilisk  
-  Denotes serpentine creatures whose gaze or breath can cause death.
-
-- **Manticora** – Manticore  
-  Represents creatures with the body of a lion, a human head, and a tail of venomous spines.
-
-- **Sprite** – Sprite  
-  Denotes small, elusive spirits associated with nature and magic.
-
-- **Satyrus** – Satyr  
-  Represents creatures with human upper bodies and goat-like lower bodies, associated with music and revelry.
-
-- **Gnomus** – Gnome  
-  Denotes small humanoids linked to the earth, known for their wisdom and craftsmanship.
-
-- **Genie** – Genie  
-  Represents magical beings that can grant wishes, often bound to lamps or other objects.
-
-- **Siren** – Siren  
-  Denotes creatures whose enchanting music lures sailors to their doom.
-
-- **Wyvern** – Wyvern  
-  Represents dragon-like creatures with two legs and a barbed tail.
-
-- **Yeti** – Yeti  
-  Denotes ape-like creatures said to inhabit snowy mountain regions.
-
-- **Leviathan** – Leviathan  
-  Represents massive sea serpents or monsters of the deep.
-
-- **Draconis** – Dragonkin  
-  Denotes lesser dragon-like creatures, often less powerful than true dragons.
-
-- **Willus** – Wisp  
-  Represents small, glowing spirits that lead travelers astray in swamps and forests.
-
-- **Poltergeist** – Poltergeist  
-  Denotes ghosts known for causing physical disturbances like loud noises and moving objects.
-
-- **Gargoylus** – Gargoyle  
-  Represents stone creatures that come to life, typically guardians of buildings.
-
-- **Naga** – Naga  
-  Denotes serpent-like beings with human faces, often associated with water and wisdom.
-
-- **Lamia** – Lamia  
-  Represents creatures with the upper body of a woman and the lower body of a serpent, known for seduction and danger.
-
-- **Medusa** – Medusa  
-  Denotes beings with snakes for hair, whose gaze can turn onlookers to stone.
-
-- **Doppelganger** – Doppelganger  
-  Represents shape-shifters capable of mimicking the appearance of others.
-
----
-
-#### **Undead Creatures with Unique Gameplay Elements**
-
-1. **Mortuus** – Undead  
-   General term for all undead beings.
-
-2. **Zombus** – Zombie  
-   Represents mindless reanimated corpses.
-
-3. **Skeletus** – Skeleton  
-   Denotes animated bones of the dead.
-
-4. **Phantasma** – Ghost  
-   Represents spirits of the deceased.
-
-5. **Umbra** – Wraith  
-   Denotes insubstantial, malevolent spirits.
-
-6. **Lich** – Lich  
-   Powerful undead sorcerers.
-
-7. **Ghulus** – Ghoul  
-   Flesh-eating undead creatures.
-
-8. **Spectrus** – Specter  
-   Visible incorporeal spirits bound to a place or object.
-
-9. **Banshee** – Banshee  
-   Spirits whose wails are omens of death.
-
-10. **Vampyrus** – Vampire  
-    Undead beings that feed on the blood of the living.
-
----
+- **Magus** - Magic User
+  Represents a magic-user.
 
 **Note:** Undead dragons (**Dracolich**) and undead magic users (**Lich**) are formed by combining **Vas** (Greater) with the appropriate noun (e.g., **Draco** for dragon or **Magus** for magic user) and **Mortuus** (Undead), possibly influenced by the spell's location.
