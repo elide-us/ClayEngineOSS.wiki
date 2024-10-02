@@ -223,29 +223,23 @@ Adverbs modify verbs, adding details about how actions are performed.
 ### **Shapes and Words of Power**
 Shapes are an integral part of spellcasting, defining how the magic interacts with space and direction.
 
-- **Orbis** – Circle  
+- **Orbis** – Circle - The Shape of White
   A perfect circular shape, often used in spells related to balance, protection, or completeness.
 
-- **Serratus** – Sawtooth Wave  
+- **Serratus** – Sawtooth Wave - The Shape of Yellow
   A zigzag pattern resembling a lightning bolt, representing chaotic or rapid energy movements.
 
-- **Rectus** – Straight Line  
+- **Rectus** – Straight Line - The Shape of Red
   A direct and forceful line, often used in spells focused on power or precision
 
-.
-
-- **Chevronis** – Chevron  
+- **Chevronis** – Chevron - The Shape of Orange
   An angled shape, symbolizing sharp, abrupt changes or chaotic motion.
 
-- **Lunaris** – Crescent  
+- **Lunaris** – Crescent - The Shape of Black
   A curved, crescent-like shape, often associated with cycles, protection, or death.
 
-- **Undula** – Sine Wave  
+- **Undula** – Sine Wave - The Shape of Blue
   A flowing, wave-like shape representing fluidity and smooth transitions.
 
-- **Spiralis** – Spiral  
+- **Spiralis** – Spiral - The Shape of Green
   A continuous, coiling shape, representing growth, regeneration, or looping cycles.
-
----
-
-This layout ensures clarity and depth, providing expanded explanations for each word while maintaining a structured, easy-to-reference format. Let me know if you’d like to refine any further aspects!
