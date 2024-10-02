@@ -220,26 +220,39 @@ Adverbs modify verbs, adding details about how actions are performed.
 - **Semel** – Once  
   Describes something done a single time.
 
-### **Shapes and Words of Power**
-Shapes are an integral part of spellcasting, defining how the magic interacts with space and direction.
+### **Shapes**
 
-- **Orbis** – Circle - The Shape of White
+Shapes are an integral part of spellcasting, defining how the magic interacts with space and direction. As mages advance in their mastery of the magical schools, they gain access to additional shapes through the synergy system, unlocking more complex and powerful spellcasting potential.
+
+- **At the 4th ring**, a mage gains access to the two shapes from their synergy schools. These are the schools adjacent to their primary school in the synergy cycle. For example, a mage specializing in **White (Life Magic)** would gain access to the shapes of **Yellow (Lightning Magic)** and **Green (Nature Magic)** at the 4th ring.
+
+- **At the 7th ring**, mages unlock access to the shapes from the synergy schools of their secondary schools. Continuing the **White (Life Magic)** example, at the 7th ring, the mage would gain access to the shapes of **Red (Fire Magic)** and **Blue (Water Magic)**.
+
+- **Black (Death Magic)** is unique in that it does not participate in this synergy system. Instead, Black mages have special gameplay mechanics that allow them to unlock shapes through other means, maintaining their distinct approach to magic.
+
+In the full synergy cycle—**White -> Yellow -> Red -> Orange -> Black -> Blue -> Green**—Black is excluded from the ring-based synergy progression. For example, an **Orange (Chaos Magic)** mage would gain access to the shapes of **Red (Fire Magic)** and **Blue (Water Magic)** at the 4th ring, bypassing Black entirely.
+
+---
+
+#### **Shape and School Assignments**:
+
+- **Orbis** – Circle - The Shape of White  
   A perfect circular shape, often used in spells related to balance, protection, or completeness.
 
-- **Serratus** – Sawtooth Wave - The Shape of Yellow
+- **Serratus** – Sawtooth Wave - The Shape of Yellow  
   A zigzag pattern resembling a lightning bolt, representing chaotic or rapid energy movements.
 
-- **Rectus** – Straight Line - The Shape of Red
-  A direct and forceful line, often used in spells focused on power or precision
+- **Rectus** – Straight Line - The Shape of Red  
+  A direct and forceful line, often used in spells focused on power or precision.
 
-- **Chevronis** – Chevron - The Shape of Orange
+- **Chevronis** – Chevron - The Shape of Orange  
   An angled shape, symbolizing sharp, abrupt changes or chaotic motion.
 
-- **Lunaris** – Crescent - The Shape of Black
+- **Lunaris** – Crescent - The Shape of Black  
   A curved, crescent-like shape, often associated with cycles, protection, or death.
 
-- **Undula** – Sine Wave - The Shape of Blue
+- **Undula** – Sine Wave - The Shape of Blue  
   A flowing, wave-like shape representing fluidity and smooth transitions.
 
-- **Spiralis** – Spiral - The Shape of Green
+- **Spiralis** – Spiral - The Shape of Green  
   A continuous, coiling shape, representing growth, regeneration, or looping cycles.
