@@ -22,5 +22,5 @@ In ARPG mode, you are the **Adventurer**—a lone hero or part of a team, explor
 
 ---
 
-## Bringing the World Together**  
+## Bringing the World Together
 The genius of this hybrid system is how these two modes come together to create a cohesive world. RTS players, acting as Dungeon Masters, lay the groundwork by building complex environments and controlling hordes of minions. ARPG players, in contrast, experience these spaces as ever-changing, procedurally generated dungeons full of danger and reward. The two groups not only compete for resources but actively shape each other’s experiences. Dungeon Masters will constantly seek to outwit and overpower Adventurers, while Adventurers will hone their skills and gear to take on ever-greater challenges. The result? A living, breathing world where every player action has ripple effects on the broader ecosystem, ensuring a rich and constantly evolving gameplay experience.
